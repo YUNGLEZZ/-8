@@ -3,7 +3,7 @@
 int main(void)
 {
     char b;
-    int arr[50] = {0};
+    int arr[SIZE] = {0};
     int n = 0, k, m;
     do
     {

@@ -1,5 +1,8 @@
 // зачетка 111260343
 #include <stddef.h>
+
+#define SIZE 50
+
 void size(int *arrptr);
 void add(int *arrptr, int n);
 void show(int *arrptr, int n);

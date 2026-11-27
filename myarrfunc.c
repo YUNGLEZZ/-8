@@ -24,7 +24,7 @@ void add(int *arrptr, int n) {
 }
 void show(int *arrptr, int n) {
     for(int k = 0; k < n; k++) {
-        printf("%d | %d | %p\n", k, *arrptr, *arrptr);
+        printf("%d | %d | %p\n", k, *arrptr, arrptr);
     }
 
 
