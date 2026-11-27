@@ -1,4 +1,5 @@
 // зачетка 111260343
+#include <stddef.h>
 void size(int *pnt1);
 void add(int arr[], int n);
 void show(int arr[], int n);
