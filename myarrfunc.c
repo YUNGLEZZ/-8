@@ -5,7 +5,11 @@ void size(int *pnt1) {
     int i;
     printf("введите размер массива: \n");
     if(scanf("%d", &i)==1) {
-        *pnt1 = i;
+        if(i > 50) { 
+            printf("Ошибка\n");
+        } else {
+            *pnt1 = i;
+        }
     }
 }
 void add(int arr[], int n) {
@@ -37,7 +41,7 @@ int maxkm(int *arrptr, size_t n, int k, int m) {
     return max;
 }
 double avg_arif(int *arrptr, size_t n, int k, int m) {
-    if((k < 0) || (m >= n) || (m < 0) || (k >= m)) {
+    if((k < 0) || (m >= n) || (m < 0) || (k >= m) || (k >= n)) {
         return -1;
     }
     double avg = 0.0;
